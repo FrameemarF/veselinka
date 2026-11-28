@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2e0c09">
+<title>Сердце, бьющееся в ритме танца</title>
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Слой для фона с параллаксом -->
+<div class="bg-parallax" id="bgParallax"></div>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">Ансамбль танца «Веселинка»</div>
+    <h1>«Сердце, бьющееся в ритме танца»</h1>
+  </header>
+
+  <!-- Бордовая зона с номерами -->
+  <main class="program-zone">
+    <div class="program" id="program"></div>
+  </main>
+
+  <footer>
+    <div class="foot-band" aria-hidden="true"></div>
+    Сделано с любовью к танцу<br>
+    Фотографии: Дарья Комарова и Егор Шалыгин
+  </footer>
+</div>
+
+<!-- Модалка (остается без изменений) -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-bg-pattern" id="modalBgPattern" aria-hidden="true"></div>
+    <div class="accent" id="accent"></div>
+    <div class="modal-body" id="modalBody">
+      <button class="close" id="closeBtn" aria-label="Закрыть">×</button>
+      <h2 id="modalTitle"></h2>
+      <div class="meta" id="modalMeta"></div>
+      <img class="photo" id="modalPhoto" alt="">
+      <p id="modalDesc"></p>
+      <div class="who" id="modalWho"></div>
+      <p class="modal-empty" id="modalEmpty">Фото и описание скоро появятся</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
